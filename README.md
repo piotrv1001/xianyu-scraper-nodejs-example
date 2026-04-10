@@ -2,6 +2,8 @@
 
 This example shows how to scrape product listings from [Xianyu](https://www.goofish.com/) (also known as Goofish) — China's largest second-hand marketplace — using the [Xianyu / Goofish Listings Scraper](https://apify.com/piotrv1001/xianyu-goofish-listings-scraper) actor on Apify. No browser automation or reverse engineering required: just call the actor via the Apify API client and get structured data back.
 
+![Xianyu scraper results showing listings with prices, images, and seller details](./xianyu_results.png)
+
 ## What this example does
 
 - Calls the Xianyu / Goofish Listings Scraper actor with a list of search keywords
